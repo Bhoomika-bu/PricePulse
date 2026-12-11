@@ -1,2 +1,4 @@
-# PricePulse
-Machine Learning Based Price Prediction System
+streamlit
+pandas
+scikit-learn
+joblib
